@@ -2,7 +2,7 @@ General working will be provided under this page for various aspects of design f
 
 ## I - Plugin Compatibility Scenarios
 
-Some general test cases have been thought up in order to help determine typical plugin replacement scenarios when installing over an older versions. This has helped determine cases where failure modes can occur that trigger the safe mode functionality of PearlZip and also to flesh out typical safe use cases by considering 'classpath hell' type degenerate scenarios that result from installations. 
+Some general test cases have been thought up in order to help determine typical plugin replacement scenarios when installing over an older version. This has helped determine cases where failure modes can occur that trigger the safe mode functionality of PearlZip and also to flesh out typical safe use cases by considering 'classpath hell' type degenerate scenarios that result from installations. 
 
 It is noted that in safe mode a purge/purge all plugin(s) functionality can help baseline the PearlZip environment to ensure a clean install of a new plugin. In addition, the metadata file for plugins can stipulate explicitly what plugins need to be removed (via key _remove-pattern_) in certain scenarios.
 
