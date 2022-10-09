@@ -1,6 +1,6 @@
 General working will be provided under this page for various aspects of design for the PearlZip Application.
 
-## I - Plugin Compatibility Scenarios
+## I - Plugin Compatibility Scenarios (Redundant: Improved upon with feature ticket PZ-256)
 
 Some general test cases have been thought up in order to help determine typical plugin replacement scenarios when installing over an older version. This has helped determine cases where failure modes can occur that trigger the safe mode functionality of PearlZip and also to flesh out typical safe use cases by considering 'classpath hell' type degenerate scenarios that result from installations. 
 
