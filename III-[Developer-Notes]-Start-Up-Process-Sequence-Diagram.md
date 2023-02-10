@@ -4,5 +4,5 @@ The below sequence diagrams have been provided to document the evolution of the 
 ## I - Initial Boot Sequence
 ![PearlZip Boot Sequence Diagram - Version 1](images/PZ-267_pz-startup.png)
 
-## I - Updated Modular Boot Sequence(PZ-269)
+## II - Updated Modular Boot Sequence(PZ-269)
 ![PearlZip Boot Sequence Diagram - Version 2](images/PZ-267_pz-startup_v2.png)
